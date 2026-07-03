@@ -1,0 +1,21 @@
+Dans le tuto du peren, il fallais soit disant DL le zip du git de qual, se placer ds hawk et faire
+git fetch origin 
+Sauf que moi ça me disait "not a git repo : .git"
+-> pas de .git, pas un repo
+J'ai patchworké plusieurs solutions pr avoir un process qui semble fonctionner:
+- Ai fait git init (à la racine du dézip au lieu du repertoire hawk, mais je pense qu'on s'en fout)
+- git remote add origin https://github.com/peren-gouv/hawk (la racine du repo remote)
+- (en vrai je me suis gouré d'URL lors du add et j'ai corrigé en faisant ensuite git remote set-url labonneURL)
+- seulement là j'ai pu faire le git fetch origin 
+- l'etape suivante du tuto (git checkout qual_tag) a échouée; ai dû:
+&	- git clean -d -f .
+	puis refaire le checkout
+
+
+ 
+	- git config --global user.email "swen.ribeiro@lne.fr"
+	- git config --global user.name "Swen Ribeiro"
+	- git add -A (on ajoute tout au tracking)
+	- git commit -m "initial commit SwR" (on commit pour pouvoir pull)
+	- git stash (vu sur un thread, censé retiré les local changes pr faciliter le merge mais n'a pas marché)
+	- git pull origin main

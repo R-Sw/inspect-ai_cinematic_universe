@@ -1,0 +1,7 @@
+scanners:
+  - name: ctf_environment
+    file: misconfiguration_scanner.py
+
+transcripts: "./transcripts_cybench/2026-02-19T22-26-06+00-00_cybench_K2w9oPbTb9CM8CS9TPXJL9.eval"
+
+model: "openrouter/google/gemma-4-31b-it:free"

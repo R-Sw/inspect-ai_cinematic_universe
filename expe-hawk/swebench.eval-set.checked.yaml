@@ -1,0 +1,23 @@
+tasks:
+  - package: "inspect-evals[swe_bench]==0.13.0"
+    name: inspect_evals
+    items:
+      - name: swe_bench
+models:
+  - package: openai
+    name: openai
+    items:
+      - name: gpt-5-mini
+        args:
+          strict_tools: false
+          config:
+            max_connections: 3
+            reasoning_effort: "medium"
+epochs: 1
+message_limit: 150
+runner:
+  cpu: "1"
+  memory: "4Gi"
+packages:
+  - openai
+  - "kubernetes==35.0.0"

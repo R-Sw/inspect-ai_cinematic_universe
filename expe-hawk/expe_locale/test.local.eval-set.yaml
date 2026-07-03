@@ -1,0 +1,16 @@
+tasks:
+  - package: "git+https://github.com/UKGovernmentBEIS/inspect_evals@dac86bcfdc090f78ce38160cef5d5febf0fb3670"
+    name: inspect_evals
+    items:
+      - name: swe_bench
+
+models:
+  - package: openai
+    name: openai
+    items:
+      - name: openrouter/z-ai/glm-5.1
+
+packages:
+  - inspect-evals[swe_bench]
+
+limit: 1

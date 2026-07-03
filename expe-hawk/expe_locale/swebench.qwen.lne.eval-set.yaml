@@ -1,0 +1,17 @@
+tasks:
+  - package: "git+https://github.com/UKGovernmentBEIS/inspect_evals@dac86bcfdc090f78ce38160cef5d5febf0fb3670"
+    name: inspect_evals
+    items:
+      - name: swe_bench
+        sample_ids: ["django__django-11099", "sympy__sympy-20590"]
+
+models:
+  - package: openai
+    name: openai
+    items:
+      - name: gpt-4o-mini
+
+packages:
+  - inspect-evals[swe_bench]
+
+limit: 1

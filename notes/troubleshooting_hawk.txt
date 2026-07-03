@@ -1,0 +1,9 @@
+Lors de la migration de la plateforme prototype (peren2) vers les dev/qual,
+il fallait reconfigurer les variables d'environnement.
+Je l'ai fais ds ~/.env mais les commandes tapaient tjr ds peren2.
+Il fallait modifier .config/hawk-cli/env 
+
+Ensuite, on te fait faire l'install dans un venv-test, donc qd tu en sors à priori tu n'es plus setup.
+J'ai re-run le uv et je suis retombé, en etant ds mon venv hawk, sur l'erreur 500 que j'avais qd j'étais ds le venv_test
+Au cas, pr relancer le venv-test : 
+source ~/projets/lot_6/hawk-deploy-qual-20260612T161653Z/hawk/hawk/test-venv/bin/activate

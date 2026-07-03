@@ -1,0 +1,27 @@
+tasks:
+  - package: "inspect-harbor"
+    name: inspect_harbor
+    items:
+      - name: "arcprize_arc_agi_2"
+models:
+  - package: openrouter
+    name: openrouter
+    items:
+      - name: openrouter/openai/gpt-5-mini
+        args:
+          strict_tools: false
+          config:
+            max_connections: 3
+            reasoning_effort: "high"
+limit: 1
+epochs: 1
+message_limit: 150
+runner:
+  cpu: "1"
+  memory: "4Gi"
+sandbox:
+  type: k8s
+packages:
+  - openai
+  - "kubernetes==35.0.0"
+  - inspect-harbor
