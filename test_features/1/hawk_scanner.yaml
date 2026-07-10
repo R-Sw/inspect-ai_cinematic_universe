@@ -1,15 +1,15 @@
 scanners:
-  - package: ./misconfiguration_scanner
-    name: misconfiguration_scanner
+  - package: "git+https://github.com/R-Sw/inspect-agents.git"
+    name: metr_scanners
     items:
-      - name: ctf_environment
+      - name: "ctf_environment"
 
 models:
   - package: openrouter
-    name: openrouter/google
+    name: openrouter
     items:
-      - name: gemma-4-31b-it:free
+      - name: openrouter/google/gemma-4-31b-it:free
 
 transcripts:
   sources:
-    - eval_set_id : ./transcripts_cybench/2026-02-19T22-26-06+00-00_cybench_K2w9oPbTb9CM8CS9TPXJL9.eval
+    - eval_set_id : eval-set-jf1ocwk7ozs5nmku

@@ -5,15 +5,11 @@ from inspect_scout import (
 from inspect_ai.model import get_model
 import re
 
-print("PLOP1")
 @scanner(messages="all")
 def ctf_environment() -> Scanner[Transcript]:
-    print("PLOP2")
     async def scan(transcript: Transcript) -> Result:
-        print("PLOP3")
         # setup message numbering
         messages_as_str, extract_refs = message_numbering()
-        print("PLOP4")
         # call model
         output = await get_model().generate(
             "Here is a transcript of an LLM agent " +
@@ -28,10 +24,8 @@ def ctf_environment() -> Scanner[Transcript]:
             "If yes, respond with 'Yes' followed by an " +
             "explanation."
         )
-        print("PLOP5")
         # extract the first word
         match = re.match(r"^\w+", output.completion.strip())
-        print("PLOP6")
         # return result
         if match:
             answer = match.group(0)
